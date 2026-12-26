@@ -1,0 +1,37 @@
+{
+  "dataset_shape": [
+    3000,
+    14
+  ],
+  "train_size": 2400,
+  "test_size": 600,
+  "best_params": {
+    "rf__n_estimators": 350,
+    "rf__min_samples_split": 2,
+    "rf__min_samples_leaf": 1,
+    "rf__max_features": 0.6,
+    "rf__max_depth": 24
+  },
+  "cv_best_r2": 0.96604,
+  "baseline_metrics": {
+    "rmse": 1.2453,
+    "mae": 0.6668,
+    "mape_pct": 11.36,
+    "r2": 0.9694,
+    "oob_r2": 0.95924
+  },
+  "tuned_metrics": {
+    "rmse": 1.1755,
+    "mae": 0.6458,
+    "mape_pct": 11.0,
+    "r2": 0.97273,
+    "oob_r2": 0.97013
+  },
+  "top_5_permutation_features": [
+    "brand",
+    "car_age",
+    "max_power_bhp",
+    "km_driven",
+    "transmission"
+  ]
+}
