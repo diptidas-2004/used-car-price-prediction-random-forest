@@ -50,3 +50,9 @@ pip install -r requirements.txt
 python -m src.train
 python -m pytest -v
 ```
+---
+
+## My GitHub Profile
+
+GitHub: https://github.com/diptidas-2004
+
